@@ -1,1 +1,1 @@
-View the [Getting Started Guide](#)
+View the [Getting Started Guide](../Getting-Started)
