@@ -1,1 +1,1 @@
-Welcome to the kfb-theme wiki!
+View the [Getting Started Guide](#)
